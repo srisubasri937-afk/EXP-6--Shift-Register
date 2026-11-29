@@ -97,7 +97,7 @@ module tb6;
 ## Operation / Truth Table
 
 Register contents after each active clock edge (sin sequence = 1, 0, 1, 1)
-<img width="719" height="289" alt="image" src="https://github.com/user-attachments/assets/ea6cdd00-9850-4544-8ae4-f8c52524ed9d" />
+<img width="713" height="290" alt="WhatsApp Image 2026-11-29 at 3 41 18 PM" src="https://github.com/user-attachments/assets/cd2bcd44-6a3c-4d65-bcdf-9daaf14d0ba5" />
 
 
 ## Simulation Procedure
@@ -151,7 +151,8 @@ Q(next) = {Q[2:0], sin}
 The design was compiled and simulated using Synopsys VCS, and the functionality was verified using DVE waveform analysis, matching the expected operation table.
 
 ## Output
-<img width="1600" height="825" alt="image" src="https://github.com/user-attachments/assets/ff456d33-26aa-49e8-b298-f491e335db19" />
+<img width="720" height="193" alt="WhatsApp Image 2026-11-29 at 3 41 19 PM" src="https://github.com/user-attachments/assets/69be1cbd-0490-42b9-bbd8-b629c4566c5e" />
+
 
 ## Result
 
